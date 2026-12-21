@@ -21,6 +21,8 @@ Application Python (Streamlit) qui transforme un simple export de stock en plan 
 
 Outils : Python, pandas, Streamlit, Plotly, API Claude.
 
+**▶ Démo en ligne : [reapilote.streamlit.app](https://reapilote.streamlit.app)** (accès protégé, mot de passe sur demande via [LinkedIn](https://www.linkedin.com/in/sabah-rizki) ou [Malt](https://www.malt.fr/profile/sabahrizki)). La démo tourne sur un jeu de 1 257 références synthétiques.
+
 ---
 
 ## 2. Supply Chain OS — un mini-ERP supply chain sur Airtable
